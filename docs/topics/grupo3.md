@@ -1,8 +1,7 @@
 ---
 title: Testes, Checklists e Recursos
+description: Checklists, grupo de teste, testes manuais e automáticos, busca e captchas.
 ---
-
-# Guia de Acessibilidade
 
 ## 1. Checklists
 
@@ -10,13 +9,11 @@ title: Testes, Checklists e Recursos
 - [ ] Criar listas separadas para design, conteúdo e desenvolvimento.
 - [ ] Revisar frequentemente para garantir atualizações.
 
-<Conceito id="checklists-conceito" titulo="Conceito Checklists">
+<Conceito id="checklists-conceito">
 
 Checklists são listas práticas que garantem que os critérios de acessibilidade sejam atendidos em cada etapa do desenvolvimento de um site ou aplicação, desde o design até a implementação final. Exemplos podem ser encontrados em projetos como o <a href="https://www.a11yproject.com/checklist/" target="_blank">A11Y Project</a> <a href="#referencia-1">[1]</a>.
 
 </Conceito>
-
----
 
 ## 2. Grupo de Teste
 
@@ -24,13 +21,11 @@ Checklists são listas práticas que garantem que os critérios de acessibilidad
 - [ ] Variar deficiências representadas no grupo.
 - [ ] Conduzir testes em dispositivos móveis e desktops.
 
-<Conceito id="grupo-teste-conceito" titulo="Conceito Grupo de Teste">
+<Conceito id="grupo-teste-conceito">
 
 Grupos de teste são compostos por pessoas, preferencialmente PcD, que avaliam a acessibilidade de sistemas. O envolvimento direto dessas pessoas promove feedbacks mais reais e eficazes. <a href="#referencia-2">[2]</a>
 
 </Conceito>
-
----
 
 ## 3. Testes Manuais e Automáticos
 
@@ -38,13 +33,11 @@ Grupos de teste são compostos por pessoas, preferencialmente PcD, que avaliam a
 - [ ] Realizar testes manuais com leitores de tela.
 - [ ] Validar navegação 100% por teclado.
 
-<Conceito id="testes-conceito" titulo="Conceito Testes Manuais e Automáticos">
+<Conceito id="testes-conceito">
 
 Testes automáticos identificam problemas gerais, enquanto os manuais detectam barreiras específicas e nuances que ferramentas não podem avaliar, como a experiência do usuário. <a href="#referencia-3">[3]</a>
 
 </Conceito>
-
----
 
 ## 4. Recursos de Acessibilidade
 
@@ -52,13 +45,11 @@ Testes automáticos identificam problemas gerais, enquanto os manuais detectam b
 - [ ] Garantir suporte para contraste alto.
 - [ ] Implementar redimensionamento de texto.
 
-<Conceito id="recursos-conceito" titulo="Conceito Recursos de Acessibilidade">
+<Conceito id="recursos-conceito">
 
 Recursos de acessibilidade incluem ferramentas e funcionalidades que ajudam PcD a interagir melhor com sistemas, como legendas em vídeos, leitores de tela e contraste ajustável. <a href="#referencia-4">[4]</a>
 
 </Conceito>
-
----
 
 ## 5. Campo de Busca
 
@@ -66,13 +57,11 @@ Recursos de acessibilidade incluem ferramentas e funcionalidades que ajudam PcD 
 - [ ] Implementar suporte a navegação por teclado.
 - [ ] Garantir mensagens de erro claras para buscas inválidas.
 
-<Conceito id="campo-busca-conceito" titulo="Conceito Campo de Busca">
+<Conceito id="campo-busca-conceito">
 
 Campos de busca acessíveis permitem que usuários encontrem informações rapidamente, mesmo aqueles com baixa habilidade digital ou que usam tecnologias assistivas. <a href="#referencia-5">[5]</a>
 
 </Conceito>
-
----
 
 ## 6. Captchas
 
@@ -80,13 +69,11 @@ Campos de busca acessíveis permitem que usuários encontrem informações rapid
 - [ ] Oferecer opções como perguntas simples.
 - [ ] Garantir compatibilidade com leitores de tela.
 
-<Conceito id="captchas-conceito" titulo="Conceito Captchas">
+<Conceito id="captchas-conceito">
 
 Captchas frequentemente criam barreiras, especialmente para PcD. Métodos simples e alternativos, como perguntas textuais, são mais inclusivos. <a href="#referencia-6">[6]</a>
 
 </Conceito>
-
----
 
 ## 7. Página de Acessibilidade e Dúvidas Frequentes
 
@@ -94,13 +81,11 @@ Captchas frequentemente criam barreiras, especialmente para PcD. Métodos simple
 - [ ] Incluir tópicos de perguntas frequentes.
 - [ ] Atualizar constantemente com base no feedback.
 
-<Conceito id="pagina-acessibilidade-conceito" titulo="Conceito Página de Acessibilidade">
+<Conceito id="pagina-acessibilidade-conceito">
 
 Essas páginas orientam usuários sobre como usar as funcionalidades de acessibilidade do site, promovendo uma experiência mais independente e informada. <a href="#referencia-7">[7]</a>
 
 </Conceito>
-
----
 
 ## 8. Analfabetismo Digital
 
@@ -108,7 +93,7 @@ Essas páginas orientam usuários sobre como usar as funcionalidades de acessibi
 - [ ] Adotar ícones ilustrativos ao lado de texto.
 - [ ] Oferecer tutoriais básicos no site.
 
-<Conceito id="analfabetismo-digital-conceito" titulo="Conceito Analfabetismo Digital">
+<Conceito id="analfabetismo-digital-conceito">
 
 Analfabetismo digital refere-se à dificuldade de usar tecnologias por falta de habilidade ou conhecimento. Criar interfaces intuitivas ajuda a reduzir essa barreira. <a href="#referencia-8">[8]</a>
 

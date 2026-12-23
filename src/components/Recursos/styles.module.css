@@ -1,0 +1,18 @@
+.recursos {
+  padding: 3rem 0;
+}
+
+.icone {
+  width: 96px;
+  height: 96px;
+  margin-bottom: 1rem;
+  fill: none;
+  stroke: var(--ifm-color-primary);
+  stroke-width: 1.500;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.titulo {
+  font-size: var(--ifm-h3-font-size);
+}

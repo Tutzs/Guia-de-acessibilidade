@@ -2,6 +2,7 @@ import React, {type ComponentProps, type ReactNode} from 'react';
 import MDXComponents from '@theme-original/MDXComponents';
 import Conceito from '@site/src/components/Conceito';
 import AjusteFonte from '@site/src/components/AjusteFonte';
+import Autores from '@site/src/components/Autores';
 
 const LiOriginal = MDXComponents.li ?? 'li';
 
@@ -31,4 +32,5 @@ export default {
   input: Input,
   Conceito,
   AjusteFonte,
+  Autores,
 };

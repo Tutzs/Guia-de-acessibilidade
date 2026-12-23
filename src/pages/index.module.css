@@ -1,0 +1,27 @@
+.hero {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+@media (max-width: 996px) {
+  .hero {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 2rem 0;
+  }
+
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+}

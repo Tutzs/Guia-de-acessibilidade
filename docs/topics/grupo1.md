@@ -1,49 +1,43 @@
 ---
 title: Acessibilidade em Navegação e Design
+description: Contraste, ampliação da tela, áreas de clique, foco visível, teclado e uso da cor.
 ---
 
-# Guia de Acessibilidade
-
 ## 1. Alto contraste
+
 - [ ] Ofereça opções de alto contraste (*dark-mode*).
 
-<Conceito id="altocontraste" titulo="Conceito alto contraste">
+<Conceito id="altocontraste">
 
 O alto contraste facilita a leitura e a compreensão do conteúdo para pessoas com dificuldades visuais, como daltonismo ou visão embaçada. Quando as cores de fundo e texto têm um contraste forte, é mais fácil para essas pessoas distinguir as informações, tornando o site mais inclusivo e acessível para todos. Isso ajuda a garantir que mais pessoas possam navegar de forma eficiente e sem barreiras. <a href="#referencia-1">[1]</a>
 
 </Conceito>
 
----
-
 ## 2. Ampliação da tela
 
 - [ ] O conteúdo deve permanecer claro e organizado ao aumentar a tela com zoom em até 200%.
 
-<Conceito id="ZOOM" titulo="Conceito ampliação de tela">
+<Conceito id="ZOOM">
 
 Ao aumentar a tela com o zoom do navegador em até 200%, o conteúdo precisa continuar claro e organizado, sem que nenhuma informação desapareça ou fique sobreposta. <a href="#referencia-2">[2]</a>
 
 </Conceito>
 
----
-
 ## 3. Áreas de clique
 
 - [ ] Áreas clicáveis com no mínimo 44px (pixels) de altura e 44px de largura.
 
-<Conceito id="clique" titulo="Conceito área de clique">
+<Conceito id="clique">
 
 Os botões e áreas de clique de uma página devem ter um tamanho suficiente para que qualquer pessoa consiga usar com facilidade e segurança. Em computadores, o tamanho mínimo recomendado é de 24x24px, e em celulares é 48x48px, mesmo que o ícone ou botão em si seja menor, como, por exemplo, 40px ou 20px de largura. Porém, não devem ser tão grandes a ponto de invadirem o espaço de outros botões ou elementos próximos, ainda mais em telas menores, para não ocorrerem cliques acidentais. <a href="#referencia-3">[3]</a>
 
 </Conceito>
 
----
-
 ## 4. Design responsivo
 
 - [ ] Certifique-se de que o design seja responsivo.
 
-<Conceito id="responsivo" titulo="Conceito responsividade">
+<Conceito id="responsivo">
 
 O design responsivo é muito importante para a acessibilidade, pois permite que a interface se adapte às necessidades de quem está navegando.
 
@@ -51,13 +45,11 @@ Uma dica é começar a criar o design para celular e, depois, ajustar para compu
 
 </Conceito>
 
----
-
 ## 5. Foco visível
 
 - [ ] Tenha algum tipo de **destaque** ao redor do elemento, como borda, moldura ou brilho.
 
-<Conceito id="focov" titulo="Conceito foco visível">
+<Conceito id="focov">
 
 Garantir que o foco esteja visível na tela é essencial. O foco é como um destaque ao redor do elemento em que o usuário está interagindo, como uma borda ou moldura. Quando o foco não aparece ou simplesmente não existe, fica muito difícil navegar usando apenas o teclado.
 
@@ -65,38 +57,32 @@ Para resolver isso, use recursos visuais para mostrar claramente onde está o fo
 
 </Conceito>
 
----
-
 ## 6. Navegação 100% por teclado
 
 - [ ] Permita a navegação por meio de atalhos de teclado como o ```TAB```.
 
-<Conceito id="teclado" titulo="Conceito navegação por teclado">
+<Conceito id="teclado">
 
 Todas as funções de uma página web precisam funcionar usando apenas o teclado. Por isso, é importante evitar efeitos visuais que dependem somente do movimento do mouse, como quando passamos o cursor sobre algo (<i>mouseover</i>) para revelar informações. Uma boa alternativa é fazer com que as ações também sejam ativadas com um clique, permitindo que pessoas que usam leitores de tela consigam acessar tudo usando o teclado. <a href="#referencia-6">[6]</a>
 
 </Conceito>
 
----
-
 ## 7. Pausar, parar ou ocultar conteúdo
 
 - [ ] Em conteúdos que se movem, ofereça opções para pausar, reduzir o movimento, avançar e voltar.
 
-<Conceito id="carrossel" titulo="Conceito carrossel">
+<Conceito id="carrossel">
 
 Para conteúdos que se movem, como carrosséis, é essencial permitir que o usuário possa pausar, esconder ou parar. Movimentos automáticos sem controle podem prejudicar a experiência de pessoas com condições neurodiversas ou que usam leitores de tela. Isso acontece porque esses conteúdos podem gerar sobrecarga mental, distrair do restante da página ou dificultar a navegação.
 Por isso, evite usar movimentos automáticos sempre que possível. Se for realmente necessário mantê-los, ofereça opções de pausar e reduzir o movimento, além de botões para avançar e voltar. <a href="#referencia-7">[7]</a>
 
 </Conceito>
 
----
-
 ## 8. Tamanho da fonte
 
 - [ ] Tenha ferramentas que aumentem ou diminuam a fonte para o leitor.
 
-<Conceito id="tamanho" titulo="Conceito tamanho da fonte">
+<Conceito id="tamanho">
 
 <AjusteFonte>
 
@@ -106,13 +92,11 @@ Botões para ajuste do tamanho das letras, embora não sejam obrigatórios para 
 
 </Conceito>
 
----
-
 ## 9. Uso da cor
 
 - [ ] Use informações além da cor, como forma ou texto, para transmitir significado.
 
-<Conceito id="cor" titulo="Conceito do uso da cor">
+<Conceito id="cor">
 
 A cor não é utilizada como o único meio visual de transmitir informações, indicar uma ação, pedir uma resposta ou distinguir um elemento visual. <a href="#referencia-9">[9]</a>
 

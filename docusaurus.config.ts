@@ -69,15 +69,9 @@ const config: Config = {
         src: 'img/logo.svg',
       },
       items: [
-        {to: '/', label: 'Introdução', position: 'left', activeBaseRegex: `^/${projectName}/$`},
-        {
-          to: '/topics/grupo1/',
-          label: 'Guia de Desenvolvimento',
-          position: 'left',
-          activeBaseRegex: '/topics/',
-        },
-        {to: '/heuristicas/', label: 'Heurísticas', position: 'left'},
-        {to: '/ferramentas/', label: 'Ferramentas', position: 'left'},
+        {type: 'docSidebar', sidebarId: 'guia', label: 'Guia', position: 'left'},
+        {to: '/heuristicas', label: 'Heurísticas', position: 'left'},
+        {to: '/ferramentas', label: 'Ferramentas', position: 'left'},
         {
           href: `https://github.com/${organizationName}/${projectName}`,
           label: 'GitHub',
@@ -87,6 +81,27 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
+      links: [
+        {
+          title: 'Guia',
+          items: [
+            {label: 'Introdução', to: '/introducao'},
+            {label: 'Guia de Desenvolvimento', to: '/topics'},
+            {label: 'Heurísticas', to: '/heuristicas'},
+            {label: 'Ferramentas', to: '/ferramentas'},
+          ],
+        },
+        {
+          title: 'Projeto',
+          items: [
+            {label: 'GitHub', href: `https://github.com/${organizationName}/${projectName}`},
+            {
+              label: 'Guia original (MkDocs)',
+              href: 'https://github.com/joseandre25/IHC-G02-Guia-De-Acessibilidade',
+            },
+          ],
+        },
+      ],
       copyright: 'Feito com <a href="https://docusaurus.io/pt-BR/">Docusaurus</a>',
     },
   } satisfies Preset.ThemeConfig,

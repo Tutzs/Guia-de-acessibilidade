@@ -1,21 +1,18 @@
 ---
 title: Conteúdo e Usabilidade em Textos
+description: Formatos de conteúdo, blocos de texto, fontes, animações, orientação e idioma.
 ---
-
-# Guia de Acessibilidade
 
 ## 1. Conteúdos em Diversos Formatos
 
 - [ ] Oferecer textos alternativos para imagens
 - [ ] Disponibilizar transcrições de áudios e legendas em vídeos.
 
-<Conceito id="diversosFormatos" titulo="Conceito conteúdos em diversos formatos">
+<Conceito id="diversosFormatos">
 
 É importante diversificar os formatos de conteúdo para garantir que pessoas com diferentes habilidades possam acessar informações. Quando possível, utilize diversos formatos para atender a uma demanda maior de público. <a href="#referencia-1">[1]</a> <a href="#referencia-2">[2]</a>
 
 </Conceito>
-
----
 
 ## 2. Blocos de Texto e Parágrafos
 
@@ -23,13 +20,11 @@ title: Conteúdo e Usabilidade em Textos
 - [ ] Foram utilizados subtítulos para estruturar o conteúdo.
 - [ ] Foram utilizadas listas, quando possível, para facilitar a leitura.
 
-<Conceito id="paragrafos" titulo="Conceito blocos de texto e parágrafos">
+<Conceito id="paragrafos">
 
 Textos longos frequentemente apresentam uma estrutura complexa, com múltiplos parágrafos, subtópicos e argumentos interligados. Pessoas com dificuldades de leitura ou organização cognitiva podem ter dificuldade em identificar a estrutura principal, seguir o fluxo do texto e entender a relação entre as diferentes partes. <a href="#referencia-2">[2]</a>
 
 </Conceito>
-
----
 
 ## 3. Fontes
 
@@ -37,43 +32,37 @@ Textos longos frequentemente apresentam uma estrutura complexa, com múltiplos p
 - [ ] Foram utilizadas fontes sem serifa, como Arial ou Verdana.
 - [ ] Foi garantido espaçamento adequado entre linhas e caracteres.
 
-<Conceito id="fonte" titulo="Conceito Fontes">
+<Conceito id="fonte">
 
 Uma fonte legível e agradável melhora a experiência do usuário, tornando a leitura mais confortável e eficiente. Isso resulta em maior engajamento, satisfação e tempo de permanência na página. Também torna a leitura mais rápida e fácil, o que permite que os usuários processem informações de forma mais eficiente, aumentando sua produtividade. <a href="#referencia-6">[6]</a>
 
 </Conceito>
 
----
-
 ## 4. Animações
 
 - [ ] As animações não essenciais podem ser desativadas.
 
-<Conceito id="animacoes" titulo="Conceito animações">
+<Conceito id="animacoes">
 
 Animações podem ser distrativas ou prejudiciais para pessoas com epilepsia ou problemas de atenção. Para mitigar problemas, é recomendado permitir que o usuário pause ou desative animações. <a href="#referencia-3">[3]</a>
 
 </Conceito>
 
----
-
 ## 5. Orientação
 
 - [ ] Usuários não dependem de uma determinada orientação de tela para acessar uma função.
 
-<Conceito id="rediTexto" titulo="Conceito Orientação">
+<Conceito id="rediTexto">
 
 Em resumo, não depender da orientação da tela é fundamental para criar interfaces inclusivas, usáveis e que proporcionam uma boa experiência de usuário em uma variedade de dispositivos e contextos. Ao seguir as práticas de design responsivo e priorizar a flexibilidade da interface, os desenvolvedores podem garantir que seus aplicativos e sites sejam acessíveis e agradáveis de usar para todos. <a href="#referencia-4">[4]</a>
 
 </Conceito>
 
----
-
 ## 6. Idioma da página
 
 - [ ] O idioma da página deve ser definido para que os tradutores consigam identificar corretamente o idioma.
 
-<Conceito id="idioma" titulo="Idioma da página">
+<Conceito id="idioma">
 
 Declarar o idioma da tela é fundamental para a acessibilidade, especialmente para usuários que dependem de leitores de tela. Isso garante que o conteúdo seja lido com a pronúncia e entonação corretas, proporcionando uma experiência mais natural e compreensível. <a href="#referencia-5">[5]</a>
 

@@ -20,10 +20,10 @@ npm run serve    # abre o site gerado (a busca só funciona aqui, não no npm st
 ## Como editar
 
 - O conteúdo fica em `docs/` e a ordem do menu em `sidebars.ts`.
-- Para criar um botão "Conceito 📖", use o componente abaixo, com um `id` único na página:
+- Para criar um bloco "Conceito 📖", use o componente abaixo, com um `id` único na página:
 
 ```mdx
-<Conceito id="meu-conceito" titulo="Conceito do meu tópico">
+<Conceito id="meu-conceito">
 
 Texto da explicação.
 
