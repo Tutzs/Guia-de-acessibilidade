@@ -1,0 +1,99 @@
+@import '@fontsource/roboto/300.css';
+@import '@fontsource/roboto/400.css';
+@import '@fontsource/roboto/400-italic.css';
+@import '@fontsource/roboto/700.css';
+
+/* Paleta índigo do guia original. */
+:root {
+  --ifm-color-primary: #4051b5;
+  --ifm-color-primary-dark: #3a49a3;
+  --ifm-color-primary-darker: #36459a;
+  --ifm-color-primary-darkest: #2d397f;
+  --ifm-color-primary-light: #4f60c2;
+  --ifm-color-primary-lighter: #5969c5;
+  --ifm-color-primary-lightest: #7682cf;
+  --ifm-font-family-base: 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --guia-navbar: #4051b5;
+}
+
+/* No escuro, um tom mais claro mantém o contraste dos links. */
+[data-theme='dark'] {
+  --ifm-color-primary: #9fa8da;
+  --ifm-color-primary-dark: #858fcf;
+  --ifm-color-primary-darker: #7883ca;
+  --ifm-color-primary-darkest: #505fbb;
+  --ifm-color-primary-light: #b9c0e5;
+  --ifm-color-primary-lighter: #c6ccea;
+  --ifm-color-primary-lightest: #edeff8;
+}
+
+.markdown h1,
+.markdown h2 {
+  font-weight: 300;
+}
+
+.markdown a:not(.hash-link) {
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* Barra superior */
+.navbar {
+  --ifm-navbar-background-color: var(--guia-navbar);
+  --ifm-navbar-link-color: #fff;
+  --ifm-navbar-link-hover-color: #fff;
+}
+
+.navbar__brand,
+.navbar__brand:hover,
+.navbar__toggle,
+.navbar button[class*='toggleButton'] {
+  color: #fff;
+}
+
+.navbar__items .navbar__link:hover,
+.navbar__items .navbar__link--active {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+.navbar :focus-visible {
+  outline-color: #fff;
+}
+
+/* Menu lateral do celular: tem fundo próprio, então usa as cores do tema. */
+.navbar-sidebar {
+  --ifm-navbar-background-color: var(--ifm-background-surface-color);
+}
+
+.navbar-sidebar .navbar__brand,
+.navbar-sidebar button[class*='toggleButton'] {
+  color: var(--ifm-font-color-base);
+}
+
+.navbar-sidebar :focus-visible {
+  outline-color: var(--ifm-color-primary);
+}
+
+/* Listas de verificação */
+.markdown .contains-task-list {
+  padding-left: 0.5rem;
+}
+
+.markdown .task-list-item {
+  list-style: none;
+}
+
+.markdown .task-list-item label {
+  cursor: pointer;
+}
+
+/* As referências não podem parar embaixo da barra fixa. */
+.markdown a[id^='referencia-'] {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
